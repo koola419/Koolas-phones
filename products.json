@@ -1,0 +1,6 @@
+{
+  "phones":[{"name":"Samsung Galaxy S24 Ultra","description":"6.8-inch AMOLED, 12GB RAM, 256GB Storage","price_ghs":12500,"price_usd":950,"image":"assets/images/s24.jpg"}],
+  "accessories":[{"name":"Oraimo Power Bank 20000mAh","description":"Fast charging portable power bank","price_ghs":250,"price_usd":20,"image":"assets/images/powerbank.jpg"}],
+  "electronics":[{"name":"LG 43'' Smart TV","description":"Full HD, HDMI, WiFi","price_ghs":3100,"price_usd":230,"image":"assets/images/lg_tv.jpg"}],
+  "digital_products":[{"name":"Android Setup Guide","description":"Step-by-step phone setup tutorial","price_ghs":50,"price_usd":4,"file":"assets/files/android_guide.pdf","image":"assets/images/ebook.jpg"}]
+}

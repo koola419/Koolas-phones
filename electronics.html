@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Electronics | Koola’s Phones</title><link rel="stylesheet" href="assets/css/style.css"></head><body>
+<header><div class="logo">Koola’s Phones</div></header>
+<section class="page-header"><h1>Home & Office Electronics</h1></section>
+<section id="electronicsList" class="product-list"></section>
+<footer><p>© 2025 Koola’s Phones. All rights reserved.</p></footer>
+<script>
+fetch("products.json").then(r=>r.json()).then(d=>{
+document.getElementById("electronicsList").innerHTML=d.electronics.map(e=>\`<div class="product-card"><img src="\${e.image}" alt="\${e.name}"><h3>\${e.name}</h3><p>\${e.description}</p><p><b>GHS \${e.price_ghs}</b> | $\${e.price_usd}</p><button class="add-cart">Add to Cart</button></div>\`).join("")});
+</script><script src="assets/js/script.js"></script></body></html>

@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Digital Products | Koola’s Phones</title><link rel="stylesheet" href="assets/css/style.css"></head><body>
+<header><div class="logo">Koola’s Phones</div></header>
+<section class="page-header"><h1>Digital Downloads</h1></section>
+<section id="digitalList" class="product-list"></section>
+<footer><p>© 2025 Koola’s Phones. All rights reserved.</p></footer>
+<script>
+fetch("products.json").then(r=>r.json()).then(d=>{
+document.getElementById("digitalList").innerHTML=d.digital_products.map(x=>\`<div class="product-card"><img src="\${x.image}" alt="\${x.name}"><h3>\${x.name}</h3><p>\${x.description}</p><p><b>GHS \${x.price_ghs}</b> | $\${x.price_usd}</p><a href="\${x.file}" class="add-cart">Download</a></div>\`).join("")});
+</script><script src="assets/js/script.js"></script></body></html>
